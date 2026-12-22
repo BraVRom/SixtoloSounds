@@ -1,24 +1,61 @@
+<div align="center">
+
+<img src="assets/sixtolo.webp" width="160" alt="Logotipo de SixtoloSounds" />
+
 # SixtoloSounds 🇮🇨
 
-Fonoteca Android de humor canario, desarrollada por **Br4hx**. Proyecto independiente y no oficial.
+**La fonoteca del humor canario, en tu Android.**
+
+242 sonidos · Sin conexión · Sin anuncios · Gratis
+
+[Descargas](https://github.com/BraVRom/SixtoloSounds/releases) · [Portfolio Br4hx](https://br4hx.pages.dev/)
+
+</div>
+
+---
+
+## ¿Qué es SixtoloSounds?
+
+Una fonoteca Android inspirada en los doblajes y el humor de Sixtolo y FuckableTeam. Un proyecto independiente, hecho por afición y pensado para recordar aquellas frases y compartir alguna risa.
+
+> **Contenido para adultos:** lenguaje vulgar, referencias sexuales y humor que puede resultar ofensivo.
 
 ## Características
 
-- Reproducción de sonidos sin conexión.
-- Categorías, búsqueda, favoritos e historial.
-- Compartir sonidos y exportar tonos.
-- Sin anuncios ni telemetría en la edición actual.
+| Función | Descripción |
+| --- | --- |
+| Fonoteca | 242 sonidos organizados por categorías. |
+| Búsqueda | Encuentra tus frases favoritas en segundos. |
+| Favoritos y recientes | Tu selección, guardada en el dispositivo. |
+| Compartir | Envía un sonido desde Android. |
+| Tonos | Exporta sonidos para personalizar tu móvil. |
+| Offline | Sin cuenta, sin anuncios y sin telemetría. |
 
-**Aviso:** contiene lenguaje vulgar y humor para adultos.
+## Descarga e instalación
 
-## Descargar
+La edición de distribución se publicará en **[GitHub Releases](https://github.com/BraVRom/SixtoloSounds/releases)** cuando esté firmada y revisada. No hay un APK de producción publicado todavía.
 
-La edición de distribución se publicará en [Releases](https://github.com/BraVRom/SixtoloSounds/releases) cuando esté lista. Este repositorio contiene únicamente la información pública del proyecto; el código fuente se mantiene privado.
+Este repositorio es el escaparate de la aplicación. El código fuente se mantiene privado.
 
-## Privacidad de la aplicación
+## Privacidad
 
-La app funciona localmente y no solicita permiso de Internet. Los ajustes, favoritos e historial se guardan en el dispositivo y se pueden borrar desde la aplicación. Al compartir o exportar un sonido, la aplicación seleccionada o el sistema recibe el archivo. Los enlaces externos se abren en el navegador; GitHub y otros sitios aplican sus propias políticas de privacidad.
+La edición sin anuncios funciona localmente y no solicita permiso de Internet. Los ajustes, favoritos e historial se almacenan en el dispositivo. Puedes borrarlos desde la aplicación. Al compartir sonidos o exportar tonos, el sistema o la aplicación que elijas recibe el archivo. Los enlaces externos se abren en el navegador; GitHub y otros sitios aplican sus propias políticas.
 
-## Desarrollador
+## Créditos
 
-[Br4hx · Portfolio](https://br4hx.pages.dev/)
+<div align="center">
+<img src="assets/fuckableteam.png" width="120" alt="Emblema FuckableTeam" />
+
+**Un guiño a Sixtolo y FuckableTeam.**
+
+</div>
+
+Los audios y la identidad de sus creadores pertenecen a sus respectivos titulares. SixtoloSounds no es una aplicación oficial ni está afiliada a FuckableTeam.
+
+---
+
+<div align="center">
+
+Desarrollado por **[Br4hx](https://br4hx.pages.dev/)**
+
+</div>
