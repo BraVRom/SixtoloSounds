@@ -33,7 +33,9 @@ Una fonoteca Android inspirada en los doblajes y el humor de Sixtolo y FuckableT
 
 ## Descarga e instalación
 
-La edición de distribución se publicará en **[GitHub Releases](https://github.com/BraVRom/SixtoloSounds/releases)** cuando esté firmada y revisada. No hay un APK de producción publicado todavía.
+**[Descargar SixtoloSounds 1.5.2 para Android (APK)](https://github.com/BraVRom/SixtoloSounds/releases/download/v1.5.2/SixtoloSounds-1.5.2-release.apk)**
+
+APK de producción firmado y verificado. Consulta [las versiones y el SHA-256](https://github.com/BraVRom/SixtoloSounds/releases/tag/v1.5.2).
 
 Este repositorio es el escaparate de la aplicación. El código fuente se mantiene privado.
 
